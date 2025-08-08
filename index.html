@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Object Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Libraries -->
+  <link href="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.6.0/lib/p5.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+</head>
+
+<body>
+  <!-- ASCII Background -->
+  <div id="ascii-container"></div>
+
+  <!-- Intro Section -->
+  <div class="intro-section">
+    <div class="intro-text" id="intro-text">
+      <h1 id="hello-text">Hello!</h1>
+      <p id="desc-text">this is Steven's little archive of things</p>
+      <div id="scroll-down-arrow">↓</div>
+    </div>
+  </div>
+
+  <!-- Grid of Canvases -->
+  <div class="grid">
+    
+    <!-- 2D Spatial Canvas -->
+    <div class="canvas-container">
+      <div class="canvas-wrapper">
+        <div class="collapse-btn">✕</div>
+        <div class="canvas-inner" id="canvas-container-2"></div>
+      </div>
+      <div class="description">
+        <h3>2D Spatial Canvas</h3>
+        <p>My joyful 2D interaction with jumping cats rendered via p5.js. I essentially wanted to create an interactive visualization with p5.js. To me, this sparks a lot of joy!</p>
+      </div>
+    </div>
+
+    <!-- 3D Spatial Canvas -->
+    <div class="canvas-container">
+      <div class="canvas-wrapper">
+        <div class="collapse-btn">✕</div>
+        <div class="canvas-inner" id="canvas-container-4"></div>
+      </div>
+      <div class="description">
+        <h3>A spinning cathouse</h3>
+        <p>This project was somewhat similar in spirit to my earlier 2D canvas experiment, where I explored interactive visual elements. In this case, however, I was pushing the concept further by attempting to build an interactive 3D design environment. The idea was to create a spatial form that users could actively engage with—something they could manipulate, spin around, and explore from different angles.  </p>
+      </div>
+    </div>
+
+    <!-- Temporal Structure -->
+    <div class="canvas-container">
+      <div class="canvas-wrapper">
+        <div class="collapse-btn">✕</div>
+        <iframe src="timeline.html" class="iframe"></iframe>
+      </div>
+      <div class="description">
+        <h3>Timeline of Events Related to Lauren Lee McCarthy's <i>Surrogate</i></h3>
+  <p>I was exploring how legislation during Donald Trump’s first presidential term, the COVID-19 pandemic, and the rapid proliferation of digital technologies have shaped Lauren Lee McCarthy’s work. The timeline below presented a preliminary dataset assembled to trace the sociopolitical conditions that informed and influenced her artistic practice.</p>
+      </div>
+    </div>
+
+    <!-- Relational Structure -->
+    <div class="canvas-container">
+      <div class="canvas-wrapper">
+        <div class="collapse-btn">✕</div>
+        <iframe src="https://sfdduncan.github.io/Colloquium_I_Final/network_map.html" class="iframe"></iframe>
+      </div>
+      <div class="description">
+        <h3>Relational Structure</h3>
+        <p>This is a relational diagram I created to map out my research interests and the potential methodologies I aim to explore in this program. I wanted to reimagine the traditional network diagram by placing it within a 3D environment, allowing for a more dynamic and immersive visualization of how my inquiries intersect, overlap, and operate within a broader system of thought.</p>
+      </div>
+    </div>
+
+    <!-- Geospatial Structure -->
+    <div class="canvas-container">
+      <div class="canvas-wrapper">
+        <div class="collapse-btn">✕</div>
+        <div class="canvas-inner" id="mapbox-container-3" style="width:100%;"></div>
+      </div>
+      <div class="description">
+        <h3>Mapping NYC Surveillance</h3>
+        <p>This is part of a dataset that I have been meaning to visualize. I already have a webmapping background, but I thought it was fun to take another stab at collecting and visualizing another dataset pertaining to my general research interests.</p>
+      </div>
+    </div>
+
+    <!-- Engagement Component -->
+    <div class="canvas-container">
+      <div class="canvas-wrapper">
+        <div class="collapse-btn">✕</div>
+        <iframe src="Firebase/index.html" class="iframe"></iframe>
+      </div>
+      <div class="description">
+        <h3>Let's Talk About Surveillance in Our Homes</h3>
+        <p>This is a simple survey I designed to gather people's thoughts on domestic surveillance. It offers insight into how others perceive being watched in their own homes—helping me better understand broader perspectives and ensuring I’m not just stuck in my own little bubble of fear.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.js"></script>
+  <script src="timeline.js"></script>
+  <script src="map.js"></script>
+  <script src="mccarthy-simple.js"></script>
+  <script src="cat_jump.js"></script>
+  <script src="model-viewer.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
